@@ -70,34 +70,62 @@ Built around a simple business question: **where should someone buy a home in Se
 
 <details>
 <summary><strong>1. Table Join</strong> — Linked <code>listings.csv</code> and <code>calendar.csv</code></summary>
+
 <br>
 
 ```text
 listings.csv [Id] = calendar.csv [Listing Id]
-
 ```
 
-Raw prices had `$` and `,`, so direct number conversion turned them into `Null`. Both stayed **String** and were cleaned with:
+</details>
 
-* **Listings (`Price Clean`):** `FLOAT(REPLACE(REPLACE([Price], "$", ""), ",", ""))`
-* **Calendar (`Calendar Price Clean`):** `FLOAT(REPLACE(REPLACE([Price (Calendar.Csv)], "$", ""), ",", ""))`
+<details>
+<summary><strong>2. Price Cleaning</strong> — Removed <code>$</code> and <code>,</code> symbols</summary>
+
+<br>
+
+Raw prices had `$` and `,`, so direct number conversion turned them into `Null`. Both stayed `String` and were cleaned with:
+
+* **Listings (`Price Clean`):**
+  ```text
+  FLOAT(REPLACE(REPLACE([Price], "$", ""), ",", ""))
+  ```
+* **Calendar (`Calendar Price Clean`):**
+  ```text
+  FLOAT(REPLACE(REPLACE([Price (Calendar.Csv)], "$", ""), ",", ""))
+  ```
+
+</details>
+
+<details>
+<summary><strong>3. Locale & Map Setup</strong> — Fixed US zip code recognition</summary>
+
+<br>
 
 ```text
 File → Workbook Locale... → English (United States)
-
 ```
 
-Also set `Map → Edit Locations...` to **United States** and gave `Zipcode` the **ZIP Code/Postcode** geographic role.
+Also set **Map → Edit Locations...** to **United States** and gave `Zipcode` the **ZIP Code/Postcode** geographic role.
+
+</details>
+
+<details>
+<summary><strong>4. Filters & Date Granularity</strong> — Cleaned bedroom and revenue views</summary>
+
+<br>
 
 * Removed `Null` and `0`-bedroom entries from bedroom charts.
 * Switched `Date` to weekly buckets for the 2016 revenue line.
+
+</details>
 
 ---
 
 ## 🧰 Tools Used
 
 | Tool | Role |
-| --- | --- |
+| :--- | :--- |
 | **Tableau Public** | Joins, calculated fields, maps, interactive dashboard |
 | **GitHub** | Project docs, version control, portfolio showcase |
 
@@ -107,10 +135,6 @@ Also set `Map → Edit Locations...` to **United States** and gave `Zipcode` the
 
 **Arpan Kumar Moharana**
 
-* 🌐 **Portfolio:** [arpanmoharana.github.io](https://arpanmoharana.github.io/)
-* 💼 **LinkedIn:** [linkedin.com/in/arpan-kumar-moharana](https://www.linkedin.com/in/arpan-kumar-moharana/)
-* 📈 **Tableau Public:** [MiniprojectTableau Dashboard](https://public.tableau.com/app/profile/a.m7135/viz/MiniprojectTableau_17977765916090/Dashboard1)
-
-```
-
-```
+* 🌐 Portfolio: [arpanmoharana.github.io](https://arpanmoharana.github.io/)
+* 💼 LinkedIn: [linkedin.com/in/arpan-kumar-moharana](https://www.linkedin.com/in/arpan-kumar-moharana/)
+* 📈 Tableau Public: [MiniprojectTableau Dashboard](https://public.tableau.com/app/profile/a.m7135/viz/MiniprojectTableau_17977765916090/Dashboard1)
