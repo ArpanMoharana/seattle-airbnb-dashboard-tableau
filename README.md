@@ -7,7 +7,7 @@
 [![Tableau Public](https://img.shields.io/badge/Tableau%20Public-Live%20Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/a.m7135/viz/MiniprojectTableau_17977765916090/Dashboard1)
 [![Dataset](https://img.shields.io/badge/Dataset-Kaggle%202016-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/alexanderfreberg/airbnb-listings-2016-dataset)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arpan-kumar-moharana/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-arpanmoharana.github.io-181717?style=for-the-badge&logo=github&logoColor=white)](https://arpanmoharana.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=github&logoColor=white)](https://arpanmoharana.github.io/)
 
 An end-to-end data visualization project using **2016 Seattle Airbnb Open Data** to check nightly prices by zip code, bedroom pricing, competition, and yearly revenue trends.
 
